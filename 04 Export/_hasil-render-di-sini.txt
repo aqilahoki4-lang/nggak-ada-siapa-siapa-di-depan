@@ -1,0 +1,8 @@
+EXPORT
+
+Format: 1080 x 1920 (9:16), 30 fps, H.264
+Audio: -14 LUFS
+
+Sebelum diunggah, tes tontonannya dalam keadaan BISU.
+Kalau videonya masih kena tanpa suara sama sekali, naskah dan visualnya
+sudah berdiri sendiri, dan audionya tinggal jadi bonus.

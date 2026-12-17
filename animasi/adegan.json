@@ -1,0 +1,249 @@
+[
+ {
+  "no": 1,
+  "mulai": 0,
+  "selesai": 5.92,
+  "bab": "Pembuka",
+  "judul": "Lari yang tak pernah sampai",
+  "narasi": "Pernah ngerasa nggak… kamu udah lari sekencang itu, tapi nggak pernah sampai?",
+  "transisi_masuk": "none",
+  "wajah_npc": true
+ },
+ {
+  "no": 2,
+  "mulai": 5.92,
+  "selesai": 11.66,
+  "bab": "Pembuka",
+  "judul": "Lawan tanpa wajah",
+  "narasi": "Dari kecil, kamu dikasih lawan lari yang nggak pernah kamu lihat wajahnya.",
+  "transisi_masuk": "dissolve",
+  "wajah_npc": true
+ },
+ {
+  "no": 3,
+  "mulai": 11.66,
+  "selesai": 15.9,
+  "bab": "Kalimat itu duluan",
+  "judul": "Umur sembilan",
+  "narasi": "Umur sembilan, kamu bawa pulang nilai yang kamu kira bagus,",
+  "transisi_masuk": "halaman",
+  "judul_bab": "Kalimat itu duluan",
+  "wajah_npc": true
+ },
+ {
+  "no": 4,
+  "mulai": 15.9,
+  "selesai": 19.05,
+  "bab": "Kalimat itu duluan",
+  "judul": "Nama anak tetangga",
+  "narasi": "tapi yang kedengeran malah nama anak tetangga.",
+  "transisi_masuk": "none",
+  "benda_gelap": 1,
+  "sosok_muncul": true,
+  "wajah_npc": true
+ },
+ {
+  "no": 5,
+  "mulai": 19.05,
+  "selesai": 26.28,
+  "bab": "Kalimat itu duluan",
+  "judul": "Umur tiga belas",
+  "narasi": "Umur tiga belas, kamu berhenti cerita di meja makan, karena yang ditanya duluan selalu kabar sepupumu.",
+  "transisi_masuk": "dissolve",
+  "benda_gelap": 2,
+  "wajah_npc": true
+ },
+ {
+  "no": 6,
+  "mulai": 26.28,
+  "selesai": 33.4,
+  "bab": "Kalimat itu duluan",
+  "judul": "Umur tujuh belas",
+  "narasi": "Umur tujuh belas, kamu daftar tiga kali, tapi yang diceritain ke tamu tetap anaknya teman ayahmu.",
+  "transisi_masuk": "dissolve",
+  "benda_gelap": 3,
+  "wajah_npc": true
+ },
+ {
+  "no": 7,
+  "mulai": 33.4,
+  "selesai": 42.14,
+  "bab": "Kalimat itu duluan",
+  "judul": "Dan sekarang",
+  "narasi": "Dan sekarang, waktu kamu lagi ngebangun sesuatu pelan-pelan, yang disebut tetap teman seangkatanmu yang udah \"jadi\".",
+  "transisi_masuk": "dissolve",
+  "benda_gelap": 4,
+  "wajah_npc": true
+ },
+ {
+  "no": 8,
+  "mulai": 42.14,
+  "selesai": 49.88,
+  "bab": "Kalimat itu duluan",
+  "judul": "Namanya ganti-ganti",
+  "narasi": "Namanya ganti-ganti terus. Tapi orangnya sama: selalu yang lebih. Dan selalu di depan kamu.",
+  "transisi_masuk": "dissolve",
+  "wajah_npc": true
+ },
+ {
+  "no": 9,
+  "mulai": 49.88,
+  "selesai": 55.84,
+  "bab": "Yang nggak kelihatan",
+  "judul": "Jalan pulang",
+  "narasi": "Nggak ada yang lihat kamu baca nilaimu sendiri dulu di jalan pulang, nebak-nebak itu udah cukup apa belum.",
+  "transisi_masuk": "halaman",
+  "judul_bab": "Yang nggak kelihatan",
+  "wajah_npc": true
+ },
+ {
+  "no": 10,
+  "mulai": 55.84,
+  "selesai": 61.79,
+  "bab": "Yang nggak kelihatan",
+  "judul": "Kalimat di kepala",
+  "narasi": "Nggak ada yang lihat kamu nyusun kalimat di kepala, biar kabarmu kedengeran lebih bagus dari aslinya.",
+  "transisi_masuk": "dissolve",
+  "benda_gelap": 5,
+  "wajah_npc": true
+ },
+ {
+  "no": 11,
+  "mulai": 61.79,
+  "selesai": 69.06,
+  "bab": "Yang nggak kelihatan",
+  "judul": "Lega, bukan senang",
+  "narasi": "Nggak ada yang tahu, waktu akhirnya kamu berhasil, yang kamu rasain bukan seneng — cuma lega karena nggak kalah lagi.",
+  "transisi_masuk": "dissolve",
+  "benda_gelap": 6,
+  "wajah_npc": true
+ },
+ {
+  "no": 12,
+  "mulai": 69.06,
+  "selesai": 73.54,
+  "bab": "Yang nggak kelihatan",
+  "judul": "Cuma usahanya",
+  "narasi": "Yang nggak pernah kelihatan, cuma usahanya.",
+  "transisi_masuk": "dissolve",
+  "kartu_kunci": true,
+  "wajah_npc": true
+ },
+ {
+  "no": 13,
+  "mulai": 73.54,
+  "selesai": 83.84,
+  "bab": "Berhenti lari",
+  "judul": "Sampai suatu malam",
+  "narasi": "Sampai suatu malam, kamu capek banget, dan kamu berhenti sebentar. Kamu nengok ke depan, nyari orang yang dari tadi kamu kejar.",
+  "transisi_masuk": "halaman",
+  "hening": [
+   82.68,
+   83.84
+  ],
+  "judul_bab": "Berhenti lari",
+  "wajah_npc": true
+ },
+ {
+  "no": 14,
+  "mulai": 83.84,
+  "selesai": 89.81,
+  "bab": "Berhenti lari",
+  "judul": "Nggak pernah ada",
+  "narasi": "Nggak ada siapa-siapa. Nggak pernah ada. Yang dari tadi lari, cuma kamu sendiri.",
+  "transisi_masuk": "none",
+  "sosok_memudar": [
+   83.84,
+   89.81
+  ],
+  "kartu_kunci": true,
+  "wajah_npc": true,
+  "ramai": "lapis gerak minimal 3, tetap pelan"
+ },
+ {
+  "no": 15,
+  "mulai": 89.81,
+  "selesai": 99.94,
+  "bab": "Yang akhirnya dengar",
+  "judul": "Harga diri bersyarat",
+  "narasi": "Dalam psikologi, ada yang namanya harga diri bersyarat: waktu rasa cukupmu digantung sama syarat — harus lebih dulu, baru boleh ngerasa berharga.",
+  "transisi_masuk": "halaman",
+  "judul_bab": "Yang akhirnya dengar",
+  "wajah_npc": true
+ },
+ {
+  "no": 16,
+  "mulai": 99.94,
+  "selesai": 106.55,
+  "bab": "Yang akhirnya dengar",
+  "judul": "Titipan",
+  "narasi": "Dan syarat-syarat itu bukan kamu yang bikin. Itu titipan. Dari tiap nama yang disebut di depanmu.",
+  "transisi_masuk": "dissolve",
+  "kartu_kunci": true,
+  "wajah_npc": true
+ },
+ {
+  "no": 17,
+  "mulai": 106.55,
+  "selesai": 114.3,
+  "bab": "Yang akhirnya dengar",
+  "judul": "Daftar yang nggak habis",
+  "narasi": "Kamu nggak pernah ngasih syarat sebanyak itu ke sahabatmu. Jadi kenapa buat dirimu sendiri, daftarnya nggak pernah habis?",
+  "transisi_masuk": "dissolve",
+  "wajah_npc": true
+ },
+ {
+  "no": 18,
+  "mulai": 114.3,
+  "selesai": 122.51,
+  "bab": "Yang akhirnya dengar",
+  "judul": "Anak yang pulang",
+  "narasi": "Malam ini, coba satu hal kecil. Tutup matamu, dan bayangin anak kecil yang pulang bawa kertas nilai itu.",
+  "transisi_masuk": "dissolve",
+  "wajah_npc": true
+ },
+ {
+  "no": 19,
+  "mulai": 122.51,
+  "selesai": 131.18,
+  "bab": "Yang akhirnya dengar",
+  "judul": "Satu kalimat",
+  "narasi": "Dia masih berdiri di situ, nungguin ada yang bilang satu kalimat. Bilang ke dia: \"Buat aku, kamu nggak perlu jadi siapa-siapa.\"",
+  "transisi_masuk": "dissolve",
+  "wajah_npc": true
+ },
+ {
+  "no": 20,
+  "mulai": 131.18,
+  "selesai": 147.38,
+  "bab": "Yang akhirnya dengar",
+  "judul": "Jalan yang kosong",
+  "narasi": "Nama-nama itu mungkin bakal terus disebut. Tapi kamu… kamu nggak lagi lari ngejar bayangan. Dan jalan di depanmu masih panjang — cuma sekarang kosong. Nggak ada yang harus kamu susul.",
+  "transisi_masuk": "dissolve",
+  "wajah_npc": true
+ },
+ {
+  "no": 21,
+  "mulai": 147.38,
+  "selesai": 153.55,
+  "bab": "Yang akhirnya dengar",
+  "judul": "Versi kamu",
+  "narasi": "Versi kamu yang nggak lagi ngukur diri pakai penggaris orang lain nungguin di situ.",
+  "transisi_masuk": "dissolve",
+  "wajah_npc": true
+ },
+ {
+  "no": 22,
+  "mulai": 153.55,
+  "selesai": 165.49,
+  "bab": "Yang akhirnya dengar",
+  "judul": "Peluk pelan",
+  "narasi": "Jadi pelan-pelan aja. Nggak usah buru-buru nyusul siapa-siapa. Dan mulai malam ini, cukupin dirimu sendiri dulu. Peluk dirimu pelan-pelan, ya.",
+  "transisi_masuk": "dissolve",
+  "tahan_akhir": [
+   165.4,
+   165.49
+  ],
+  "wajah_npc": true
+ }
+]

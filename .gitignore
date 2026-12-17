@@ -1,0 +1,12 @@
+# reference repos (already public, linked in README)
+ref-9x16/
+ref-16x9/
+# reinstall with npm install
+node_modules/
+# render scratch
+animasi/source/kerja/
+animasi/source/*.mkv
+animasi/source/fz_*.png
+kerja/
+# old 16:9 copy: only LFS pointer stubs, not real audio, unused (the film uses animasi/source/bahan)
+animasi/bahan/

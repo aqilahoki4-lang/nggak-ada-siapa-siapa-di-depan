@@ -1,0 +1,121 @@
+STYLE VOICEOVER - Google AI Studio
+Naskah: "Nggak Ada Siapa-siapa di Depan" (@pelukpelan)
+Ditulis mengikuti 2 menit 46 detik TERAKHIR dari backsound.mp3
+
+Hasil pengukuran musiknya:
+  tempo          ~45 BPM (sangat lambat, nyaris tanpa denyut)
+  warna          gelap-hangat, pusat spektrum 948 Hz
+  dinamika       rentang cuma 10,7 dB - datar, tidak pernah meledak
+  puncak         menit 1:50
+  mulai memudar  menit 2:25, habis di 2:46
+
+=========================================================
+SALIN KE KOLOM STYLE
+=========================================================
+
+AUDIO PROFILE
+A young Indonesian speaker in their twenties who spent years being
+measured against someone else and never said a word about it. Natural,
+casual Jakarta Indonesian. Speaks with a heavy but tender heart.
+
+THE SCENE
+Late at night, alone. A very slow instrumental is playing in the room -
+around 45 BPM, dark and warm, almost no pulse, nothing bright in it. The
+music stays flat and patient for most of its length, lifts a little
+around the two-minute mark, then slowly fades away at the end. The
+speaker talks over it like a voice-over at the end of a quiet film:
+tired eyes, no tears left, speaking to one person who has lived the
+same thing.
+
+DIRECTOR'S NOTES
+
+Tone: bittersweet and deeply melancholic, warm and close. The sadness is
+gentle and heavy, never dramatic or theatrical. Not a narrator, not a
+motivator, not an announcer. This person is remembering, not performing.
+
+Voice: low, warm and soft, close to the microphone, slightly husky, with
+natural audible breaths. Match the dark colour of the music - keep the
+voice low in the chest, never bright, never forward.
+
+Rhythm: this is the most important instruction. The music moves at about
+45 BPM, which is roughly one beat every 1.3 seconds. Speak at that pace.
+Let each line sit on the slow pulse rather than running ahead of it.
+Leave a long pause between lines - long enough that it feels slightly
+uncomfortable. Stretch the last word of the heavy lines.
+
+Dynamics: the music only moves within about 10 dB, so the voice must
+stay within a narrow range too. Never get loud. Never drop to nothing.
+The whole piece lives between a murmur and a quiet speaking voice.
+
+Emotional arc:
+- Opening question: fragile and tired, asked almost to themselves.
+- The four ages: keep the voice almost level, like reporting facts. Do
+  not add sadness here; the restraint is what hurts. Only the second
+  half of each sentence sinks slightly, where the other name is said.
+- "Namanya ganti-ganti terus...": the ache finally shows. Slow,
+  resigned, each sentence quieter than the last.
+- The three "Nggak ada yang lihat / Nggak ada yang tahu" lines: the most
+  held-back part. Softest voice, like talking through a closed throat.
+  Let it almost break on "cuma lega karena nggak kalah lagi."
+- "Yang nggak pernah kelihatan, cuma usahanya.": flat, quiet, final. Do
+  not push it. Long silence after.
+- "<breath> Sampai suatu malam... berhenti sebentar.": a real exhale
+  first. Pure exhaustion, no self-pity.
+- "Nggak ada siapa-siapa. / Nggak pernah ada.": the lowest point.
+  Barely spoken. "Nggak pernah ada." is the slowest line in the script.
+  Leave space before and after it.
+- Psychology part: calm and tender, like someone finally explaining
+  something gently. "Itu titipan. Dari tiap nama yang disebut di
+  depanmu." is warm and absolving, never accusing. Nobody is blamed.
+- "Malam ini, coba satu hal kecil.": turn toward the listener. Closer
+  and quieter than anything before it.
+- "Buat aku, kamu nggak perlu jadi siapa-siapa.": slow and sincere, the
+  way you speak to a child - because that is who is being spoken to.
+- Closing: the voice warms slightly but stays quiet. The music is fading
+  here, so the voice fades with it. Do not become hopeful or full. This
+  ending settles down, it does not lift. "Peluk dirimu pelan-pelan, ya."
+  is the softest and slowest line of all, almost whispered, like a hug.
+
+Pronunciation: say "nggak" naturally, the way it is spoken in daily
+conversation. "Harga diri bersyarat" in calm, plain Indonesian - do not
+announce it like a term. There is no English phrase in this script.
+
+=========================================================
+VERSI PENDEK (kalau kolomnya tidak muat)
+=========================================================
+
+Very slow, around 45 BPM. Soft, hushed, intimate, low in the chest.
+Dark and warm, never bright. Long uncomfortable pauses between lines.
+Narrow dynamic range - never loud, never silent. Restrained: no dramatic
+emotion, no voice break. Like speaking quietly to one person at night.
+
+=========================================================
+TAG EKSPRESI - maksimal tiga di seluruh naskah
+=========================================================
+  breath      sebelum "Sampai suatu malam," dan sebelum "Malam ini,"
+  whispering  "Nggak ada siapa-siapa." dan baris penutup
+JANGAN: whimper, gasp, tsk, yawn, laugh.
+
+=========================================================
+PENEMPATAN DI TIMELINE
+=========================================================
+Generate per blok, lalu taruh di editor pada detik berikut. Dengan
+begini narasinya pasti jatuh di tempat yang benar, tidak bergantung
+pada kecepatan baca mesinnya.
+
+  0:00   Blok 1  pembuka
+  0:14   Blok 2  empat umur
+  0:50   Blok 3  "Nggak ada yang lihat..."
+  1:20   Blok 4  "Sampai suatu malam..."
+  1:35   Blok 5  "Nggak ada siapa-siapa..."   <- selesai sebelum 1:48
+  1:50   Blok 6  psikologi                    <- PUNCAK MUSIK
+  2:12   Blok 7  latihan kecil
+  2:25   Blok 8  penutup                      <- musik mulai memudar
+  2:43   baris terakhir selesai
+
+Kenapa begitu: puncak musik di 1:50 sengaja TIDAK ditaruh di bawah
+"Nggak ada siapa-siapa" - momen itu justru butuh kekosongan. Puncaknya
+dipakai untuk "Itu titipan. Dari tiap nama yang disebut di depanmu.",
+supaya naiknya musik terasa seperti kelegaan, bukan seperti kesedihan
+yang dibesar-besarkan. Dan baris penutup jatuh tepat di dalam fade-out
+alami lagunya, jadi suara dan musik habis bersamaan.

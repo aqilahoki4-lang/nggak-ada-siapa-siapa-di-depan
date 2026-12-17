@@ -1,0 +1,2740 @@
+{
+ "audio": "Audio Final.wav",
+ "durasi": 165.49,
+ "bahasa": "id",
+ "model": "faster-whisper large-v3-turbo",
+ "catatan": "Waktu mengikuti Audio Final.wav (detik). Kata dibaca dari rekaman bersih per bab lalu digeser ke posisi terukurnya di Audio Final.",
+ "bab": [
+  {
+   "bab": "Narasi",
+   "mulai": 0.0,
+   "selesai": 165.49
+  }
+ ],
+ "segments": [
+  {
+   "id": 1,
+   "bab": "Narasi",
+   "start": 0.0,
+   "end": 5.5,
+   "text": "Pernah ngerasa nggak? Kamu udah lari sekenceng itu, tapi nggak pernah sampai.",
+   "words": [
+    {
+     "word": "Pernah",
+     "start": 0.0,
+     "end": 0.26,
+     "p": 0.976
+    },
+    {
+     "word": "ngerasa",
+     "start": 0.26,
+     "end": 0.66,
+     "p": 0.993
+    },
+    {
+     "word": "nggak?",
+     "start": 0.66,
+     "end": 0.84,
+     "p": 0.304
+    },
+    {
+     "word": "Kamu",
+     "start": 1.36,
+     "end": 2.08,
+     "p": 0.999
+    },
+    {
+     "word": "udah",
+     "start": 2.08,
+     "end": 2.2,
+     "p": 0.991
+    },
+    {
+     "word": "lari",
+     "start": 2.2,
+     "end": 2.5,
+     "p": 1.0
+    },
+    {
+     "word": "sekenceng",
+     "start": 2.5,
+     "end": 3.04,
+     "p": 0.976
+    },
+    {
+     "word": "itu,",
+     "start": 3.04,
+     "end": 3.44,
+     "p": 1.0
+    },
+    {
+     "word": "tapi",
+     "start": 3.84,
+     "end": 4.68,
+     "p": 0.975
+    },
+    {
+     "word": "nggak",
+     "start": 4.68,
+     "end": 4.82,
+     "p": 0.98
+    },
+    {
+     "word": "pernah",
+     "start": 4.82,
+     "end": 5.06,
+     "p": 1.0
+    },
+    {
+     "word": "sampai.",
+     "start": 5.06,
+     "end": 5.5,
+     "p": 0.999
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "bab": "Narasi",
+   "start": 6.34,
+   "end": 11.32,
+   "text": "Dari kecil, kamu dikasih lawan lari yang nggak pernah kamu lihat wajahnya.",
+   "words": [
+    {
+     "word": "Dari",
+     "start": 6.34,
+     "end": 6.92,
+     "p": 0.999
+    },
+    {
+     "word": "kecil,",
+     "start": 6.92,
+     "end": 7.42,
+     "p": 1.0
+    },
+    {
+     "word": "kamu",
+     "start": 7.92,
+     "end": 8.62,
+     "p": 0.993
+    },
+    {
+     "word": "dikasih",
+     "start": 8.62,
+     "end": 9.02,
+     "p": 0.999
+    },
+    {
+     "word": "lawan",
+     "start": 9.02,
+     "end": 9.36,
+     "p": 0.999
+    },
+    {
+     "word": "lari",
+     "start": 9.36,
+     "end": 9.68,
+     "p": 1.0
+    },
+    {
+     "word": "yang",
+     "start": 9.68,
+     "end": 9.8,
+     "p": 0.999
+    },
+    {
+     "word": "nggak",
+     "start": 9.8,
+     "end": 9.94,
+     "p": 0.994
+    },
+    {
+     "word": "pernah",
+     "start": 9.94,
+     "end": 10.32,
+     "p": 1.0
+    },
+    {
+     "word": "kamu",
+     "start": 10.32,
+     "end": 10.6,
+     "p": 0.999
+    },
+    {
+     "word": "lihat",
+     "start": 10.6,
+     "end": 10.8,
+     "p": 0.968
+    },
+    {
+     "word": "wajahnya.",
+     "start": 10.8,
+     "end": 11.32,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "bab": "Narasi",
+   "start": 12.0,
+   "end": 15.66,
+   "text": "Umur sembilan, kamu bawa pulang nilai yang kamu kira bagus.",
+   "words": [
+    {
+     "word": "Umur",
+     "start": 12.0,
+     "end": 12.48,
+     "p": 0.997
+    },
+    {
+     "word": "sembilan,",
+     "start": 12.48,
+     "end": 12.98,
+     "p": 0.882
+    },
+    {
+     "word": "kamu",
+     "start": 13.68,
+     "end": 13.84,
+     "p": 0.998
+    },
+    {
+     "word": "bawa",
+     "start": 13.84,
+     "end": 14.04,
+     "p": 0.999
+    },
+    {
+     "word": "pulang",
+     "start": 14.04,
+     "end": 14.34,
+     "p": 1.0
+    },
+    {
+     "word": "nilai",
+     "start": 14.34,
+     "end": 14.58,
+     "p": 0.82
+    },
+    {
+     "word": "yang",
+     "start": 14.58,
+     "end": 14.74,
+     "p": 0.998
+    },
+    {
+     "word": "kamu",
+     "start": 14.74,
+     "end": 14.94,
+     "p": 0.999
+    },
+    {
+     "word": "kira",
+     "start": 14.94,
+     "end": 15.18,
+     "p": 1.0
+    },
+    {
+     "word": "bagus.",
+     "start": 15.18,
+     "end": 15.66,
+     "p": 0.999
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "bab": "Narasi",
+   "start": 16.14,
+   "end": 18.7,
+   "text": "Tapi yang kedengeran melah nama anak tetanggamu.",
+   "words": [
+    {
+     "word": "Tapi",
+     "start": 16.14,
+     "end": 16.74,
+     "p": 0.999
+    },
+    {
+     "word": "yang",
+     "start": 16.74,
+     "end": 16.86,
+     "p": 0.998
+    },
+    {
+     "word": "kedengeran",
+     "start": 16.86,
+     "end": 17.3,
+     "p": 0.995
+    },
+    {
+     "word": "melah",
+     "start": 17.3,
+     "end": 17.56,
+     "p": 0.796
+    },
+    {
+     "word": "nama",
+     "start": 17.56,
+     "end": 17.82,
+     "p": 0.999
+    },
+    {
+     "word": "anak",
+     "start": 17.82,
+     "end": 18.04,
+     "p": 1.0
+    },
+    {
+     "word": "tetanggamu.",
+     "start": 18.04,
+     "end": 18.7,
+     "p": 0.987
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "bab": "Narasi",
+   "start": 19.4,
+   "end": 22.98,
+   "text": "Umur tiga belas, kamu berhenti cerita di meja makan.",
+   "words": [
+    {
+     "word": "Umur",
+     "start": 19.4,
+     "end": 19.9,
+     "p": 0.999
+    },
+    {
+     "word": "tiga",
+     "start": 19.9,
+     "end": 20.12,
+     "p": 0.958
+    },
+    {
+     "word": "belas,",
+     "start": 20.12,
+     "end": 20.6,
+     "p": 0.999
+    },
+    {
+     "word": "kamu",
+     "start": 21.34,
+     "end": 21.5,
+     "p": 0.999
+    },
+    {
+     "word": "berhenti",
+     "start": 21.5,
+     "end": 21.9,
+     "p": 0.998
+    },
+    {
+     "word": "cerita",
+     "start": 21.9,
+     "end": 22.28,
+     "p": 1.0
+    },
+    {
+     "word": "di",
+     "start": 22.28,
+     "end": 22.4,
+     "p": 1.0
+    },
+    {
+     "word": "meja",
+     "start": 22.4,
+     "end": 22.64,
+     "p": 1.0
+    },
+    {
+     "word": "makan.",
+     "start": 22.64,
+     "end": 22.98,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "bab": "Narasi",
+   "start": 23.7,
+   "end": 25.94,
+   "text": "Karena yang ditanya duluan selalu kabar sepupumu.",
+   "words": [
+    {
+     "word": "Karena",
+     "start": 23.7,
+     "end": 24.06,
+     "p": 0.999
+    },
+    {
+     "word": "yang",
+     "start": 24.06,
+     "end": 24.18,
+     "p": 1.0
+    },
+    {
+     "word": "ditanya",
+     "start": 24.18,
+     "end": 24.5,
+     "p": 0.999
+    },
+    {
+     "word": "duluan",
+     "start": 24.5,
+     "end": 24.86,
+     "p": 1.0
+    },
+    {
+     "word": "selalu",
+     "start": 24.86,
+     "end": 25.24,
+     "p": 0.997
+    },
+    {
+     "word": "kabar",
+     "start": 25.24,
+     "end": 25.52,
+     "p": 0.999
+    },
+    {
+     "word": "sepupumu.",
+     "start": 25.52,
+     "end": 25.94,
+     "p": 0.96
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "bab": "Narasi",
+   "start": 26.62,
+   "end": 29.56,
+   "text": "Umur tujuh belas, kamu daftar tiga kali.",
+   "words": [
+    {
+     "word": "Umur",
+     "start": 26.62,
+     "end": 27.08,
+     "p": 1.0
+    },
+    {
+     "word": "tujuh",
+     "start": 27.08,
+     "end": 27.36,
+     "p": 0.993
+    },
+    {
+     "word": "belas,",
+     "start": 27.36,
+     "end": 27.72,
+     "p": 0.999
+    },
+    {
+     "word": "kamu",
+     "start": 28.28,
+     "end": 28.6,
+     "p": 1.0
+    },
+    {
+     "word": "daftar",
+     "start": 28.6,
+     "end": 28.98,
+     "p": 1.0
+    },
+    {
+     "word": "tiga",
+     "start": 28.98,
+     "end": 29.2,
+     "p": 1.0
+    },
+    {
+     "word": "kali.",
+     "start": 29.2,
+     "end": 29.56,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "bab": "Narasi",
+   "start": 30.0,
+   "end": 33.18,
+   "text": "Tapi yang diceritain ke tamu, tetap anaknya teman ayahmu.",
+   "words": [
+    {
+     "word": "Tapi",
+     "start": 30.0,
+     "end": 30.62,
+     "p": 0.86
+    },
+    {
+     "word": "yang",
+     "start": 30.62,
+     "end": 30.74,
+     "p": 0.997
+    },
+    {
+     "word": "diceritain",
+     "start": 30.74,
+     "end": 31.22,
+     "p": 0.997
+    },
+    {
+     "word": "ke",
+     "start": 31.22,
+     "end": 31.4,
+     "p": 0.648
+    },
+    {
+     "word": "tamu,",
+     "start": 31.4,
+     "end": 31.72,
+     "p": 0.96
+    },
+    {
+     "word": "tetap",
+     "start": 31.76,
+     "end": 32.1,
+     "p": 0.939
+    },
+    {
+     "word": "anaknya",
+     "start": 32.1,
+     "end": 32.48,
+     "p": 1.0
+    },
+    {
+     "word": "teman",
+     "start": 32.48,
+     "end": 32.7,
+     "p": 0.847
+    },
+    {
+     "word": "ayahmu.",
+     "start": 32.7,
+     "end": 33.18,
+     "p": 0.999
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "bab": "Narasi",
+   "start": 33.62,
+   "end": 37.96,
+   "text": "Dan sekarang, waktu kamu lagi ngebangun sesuatu pelan -pelan,",
+   "words": [
+    {
+     "word": "Dan",
+     "start": 33.62,
+     "end": 34.26,
+     "p": 1.0
+    },
+    {
+     "word": "sekarang,",
+     "start": 34.26,
+     "end": 34.74,
+     "p": 1.0
+    },
+    {
+     "word": "waktu",
+     "start": 35.4,
+     "end": 35.82,
+     "p": 0.988
+    },
+    {
+     "word": "kamu",
+     "start": 35.82,
+     "end": 36.06,
+     "p": 1.0
+    },
+    {
+     "word": "lagi",
+     "start": 36.06,
+     "end": 36.28,
+     "p": 0.999
+    },
+    {
+     "word": "ngebangun",
+     "start": 36.28,
+     "end": 36.68,
+     "p": 0.983
+    },
+    {
+     "word": "sesuatu",
+     "start": 36.68,
+     "end": 37.16,
+     "p": 1.0
+    },
+    {
+     "word": "pelan",
+     "start": 37.16,
+     "end": 37.54,
+     "p": 0.995
+    },
+    {
+     "word": "-pelan,",
+     "start": 37.54,
+     "end": 37.96,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "bab": "Narasi",
+   "start": 38.46,
+   "end": 41.7,
+   "text": "yang disebut tetap teman seangkatanmu yang udah jadi.",
+   "words": [
+    {
+     "word": "yang",
+     "start": 38.46,
+     "end": 38.84,
+     "p": 0.988
+    },
+    {
+     "word": "disebut",
+     "start": 38.84,
+     "end": 39.26,
+     "p": 1.0
+    },
+    {
+     "word": "tetap",
+     "start": 39.26,
+     "end": 39.84,
+     "p": 0.996
+    },
+    {
+     "word": "teman",
+     "start": 39.84,
+     "end": 40.1,
+     "p": 0.987
+    },
+    {
+     "word": "seangkatanmu",
+     "start": 40.1,
+     "end": 40.72,
+     "p": 0.999
+    },
+    {
+     "word": "yang",
+     "start": 40.72,
+     "end": 40.88,
+     "p": 1.0
+    },
+    {
+     "word": "udah",
+     "start": 40.88,
+     "end": 41.12,
+     "p": 0.977
+    },
+    {
+     "word": "jadi.",
+     "start": 41.12,
+     "end": 41.7,
+     "p": 0.999
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "bab": "Narasi",
+   "start": 42.58,
+   "end": 43.84,
+   "text": "Namanya ganti -ganti terus.",
+   "words": [
+    {
+     "word": "Namanya",
+     "start": 42.58,
+     "end": 43.02,
+     "p": 0.999
+    },
+    {
+     "word": "ganti",
+     "start": 43.02,
+     "end": 43.26,
+     "p": 0.999
+    },
+    {
+     "word": "-ganti",
+     "start": 43.26,
+     "end": 43.5,
+     "p": 1.0
+    },
+    {
+     "word": "terus.",
+     "start": 43.5,
+     "end": 43.84,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "bab": "Narasi",
+   "start": 44.4,
+   "end": 45.76,
+   "text": "Tapi orangnya sama.",
+   "words": [
+    {
+     "word": "Tapi",
+     "start": 44.4,
+     "end": 45.04,
+     "p": 1.0
+    },
+    {
+     "word": "orangnya",
+     "start": 45.04,
+     "end": 45.42,
+     "p": 1.0
+    },
+    {
+     "word": "sama.",
+     "start": 45.42,
+     "end": 45.76,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "bab": "Narasi",
+   "start": 46.38,
+   "end": 47.42,
+   "text": "Selalu yang lebih.",
+   "words": [
+    {
+     "word": "Selalu",
+     "start": 46.38,
+     "end": 47.02,
+     "p": 0.999
+    },
+    {
+     "word": "yang",
+     "start": 47.02,
+     "end": 47.16,
+     "p": 1.0
+    },
+    {
+     "word": "lebih.",
+     "start": 47.16,
+     "end": 47.42,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "bab": "Narasi",
+   "start": 47.88,
+   "end": 49.46,
+   "text": "Dan selalu di depan kamu.",
+   "words": [
+    {
+     "word": "Dan",
+     "start": 47.88,
+     "end": 48.46,
+     "p": 0.999
+    },
+    {
+     "word": "selalu",
+     "start": 48.46,
+     "end": 48.84,
+     "p": 1.0
+    },
+    {
+     "word": "di",
+     "start": 48.84,
+     "end": 48.96,
+     "p": 0.996
+    },
+    {
+     "word": "depan",
+     "start": 48.96,
+     "end": 49.2,
+     "p": 1.0
+    },
+    {
+     "word": "kamu.",
+     "start": 49.2,
+     "end": 49.46,
+     "p": 0.999
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "bab": "Narasi",
+   "start": 50.3,
+   "end": 53.24,
+   "text": "Nggak ada yang lihat kamu baca nilaimu sendiri dulu di jalan pulang.",
+   "words": [
+    {
+     "word": "Nggak",
+     "start": 50.3,
+     "end": 50.48,
+     "p": 0.688
+    },
+    {
+     "word": "ada",
+     "start": 50.48,
+     "end": 50.7,
+     "p": 1.0
+    },
+    {
+     "word": "yang",
+     "start": 50.7,
+     "end": 50.8,
+     "p": 1.0
+    },
+    {
+     "word": "lihat",
+     "start": 50.8,
+     "end": 51.02,
+     "p": 0.594
+    },
+    {
+     "word": "kamu",
+     "start": 51.02,
+     "end": 51.28,
+     "p": 1.0
+    },
+    {
+     "word": "baca",
+     "start": 51.28,
+     "end": 51.54,
+     "p": 0.999
+    },
+    {
+     "word": "nilaimu",
+     "start": 51.54,
+     "end": 51.94,
+     "p": 0.993
+    },
+    {
+     "word": "sendiri",
+     "start": 51.94,
+     "end": 52.18,
+     "p": 1.0
+    },
+    {
+     "word": "dulu",
+     "start": 52.18,
+     "end": 52.48,
+     "p": 1.0
+    },
+    {
+     "word": "di",
+     "start": 52.48,
+     "end": 52.62,
+     "p": 1.0
+    },
+    {
+     "word": "jalan",
+     "start": 52.62,
+     "end": 52.88,
+     "p": 1.0
+    },
+    {
+     "word": "pulang.",
+     "start": 52.88,
+     "end": 53.24,
+     "p": 0.997
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "bab": "Narasi",
+   "start": 53.9,
+   "end": 55.48,
+   "text": "Nebak -nebak itu udah cukup apa belum?",
+   "words": [
+    {
+     "word": "Nebak",
+     "start": 53.9,
+     "end": 54.16,
+     "p": 0.995
+    },
+    {
+     "word": "-nebak",
+     "start": 54.16,
+     "end": 54.44,
+     "p": 0.998
+    },
+    {
+     "word": "itu",
+     "start": 54.44,
+     "end": 54.62,
+     "p": 0.998
+    },
+    {
+     "word": "udah",
+     "start": 54.62,
+     "end": 54.78,
+     "p": 0.997
+    },
+    {
+     "word": "cukup",
+     "start": 54.78,
+     "end": 55.12,
+     "p": 1.0
+    },
+    {
+     "word": "apa",
+     "start": 55.12,
+     "end": 55.26,
+     "p": 0.983
+    },
+    {
+     "word": "belum?",
+     "start": 55.26,
+     "end": 55.48,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "bab": "Narasi",
+   "start": 56.2,
+   "end": 58.46,
+   "text": "Nggak ada yang lihat kamu nyusun kalimat di kepala.",
+   "words": [
+    {
+     "word": "Nggak",
+     "start": 56.2,
+     "end": 56.52,
+     "p": 0.996
+    },
+    {
+     "word": "ada",
+     "start": 56.52,
+     "end": 56.72,
+     "p": 1.0
+    },
+    {
+     "word": "yang",
+     "start": 56.72,
+     "end": 56.82,
+     "p": 1.0
+    },
+    {
+     "word": "lihat",
+     "start": 56.82,
+     "end": 57.0,
+     "p": 0.994
+    },
+    {
+     "word": "kamu",
+     "start": 57.0,
+     "end": 57.24,
+     "p": 1.0
+    },
+    {
+     "word": "nyusun",
+     "start": 57.24,
+     "end": 57.56,
+     "p": 0.998
+    },
+    {
+     "word": "kalimat",
+     "start": 57.56,
+     "end": 57.96,
+     "p": 1.0
+    },
+    {
+     "word": "di",
+     "start": 57.96,
+     "end": 58.08,
+     "p": 1.0
+    },
+    {
+     "word": "kepala.",
+     "start": 58.08,
+     "end": 58.46,
+     "p": 0.999
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "bab": "Narasi",
+   "start": 58.46,
+   "end": 61.4,
+   "text": "Biar kabarmu kedengeran lebih bagus dari aslinya.",
+   "words": [
+    {
+     "word": "Biar",
+     "start": 58.46,
+     "end": 59.42,
+     "p": 0.821
+    },
+    {
+     "word": "kabarmu",
+     "start": 59.42,
+     "end": 59.82,
+     "p": 0.993
+    },
+    {
+     "word": "kedengeran",
+     "start": 59.82,
+     "end": 60.2,
+     "p": 0.98
+    },
+    {
+     "word": "lebih",
+     "start": 60.2,
+     "end": 60.38,
+     "p": 0.993
+    },
+    {
+     "word": "bagus",
+     "start": 60.38,
+     "end": 60.72,
+     "p": 0.999
+    },
+    {
+     "word": "dari",
+     "start": 60.72,
+     "end": 60.92,
+     "p": 0.963
+    },
+    {
+     "word": "aslinya.",
+     "start": 60.92,
+     "end": 61.4,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "bab": "Narasi",
+   "start": 62.18,
+   "end": 64.46,
+   "text": "Nggak ada yang tahu waktu akhirnya kamu berhasil.",
+   "words": [
+    {
+     "word": "Nggak",
+     "start": 62.18,
+     "end": 62.3,
+     "p": 0.635
+    },
+    {
+     "word": "ada",
+     "start": 62.3,
+     "end": 62.48,
+     "p": 1.0
+    },
+    {
+     "word": "yang",
+     "start": 62.48,
+     "end": 62.62,
+     "p": 1.0
+    },
+    {
+     "word": "tahu",
+     "start": 62.62,
+     "end": 62.84,
+     "p": 0.975
+    },
+    {
+     "word": "waktu",
+     "start": 62.84,
+     "end": 63.1,
+     "p": 0.984
+    },
+    {
+     "word": "akhirnya",
+     "start": 63.1,
+     "end": 63.64,
+     "p": 1.0
+    },
+    {
+     "word": "kamu",
+     "start": 63.64,
+     "end": 63.84,
+     "p": 0.999
+    },
+    {
+     "word": "berhasil.",
+     "start": 63.84,
+     "end": 64.46,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "bab": "Narasi",
+   "start": 64.84,
+   "end": 66.48,
+   "text": "Yang kamu rasain bukan senang.",
+   "words": [
+    {
+     "word": "Yang",
+     "start": 64.84,
+     "end": 65.32,
+     "p": 0.999
+    },
+    {
+     "word": "kamu",
+     "start": 65.32,
+     "end": 65.52,
+     "p": 1.0
+    },
+    {
+     "word": "rasain",
+     "start": 65.52,
+     "end": 65.86,
+     "p": 0.986
+    },
+    {
+     "word": "bukan",
+     "start": 65.86,
+     "end": 66.1,
+     "p": 1.0
+    },
+    {
+     "word": "senang.",
+     "start": 66.1,
+     "end": 66.48,
+     "p": 0.994
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "bab": "Narasi",
+   "start": 67.0,
+   "end": 68.74,
+   "text": "Cuma lega karena nggak kalah lagi.",
+   "words": [
+    {
+     "word": "Cuma",
+     "start": 67.0,
+     "end": 67.48,
+     "p": 0.995
+    },
+    {
+     "word": "lega",
+     "start": 67.48,
+     "end": 67.8,
+     "p": 0.998
+    },
+    {
+     "word": "karena",
+     "start": 67.8,
+     "end": 68.06,
+     "p": 1.0
+    },
+    {
+     "word": "nggak",
+     "start": 68.06,
+     "end": 68.2,
+     "p": 0.883
+    },
+    {
+     "word": "kalah",
+     "start": 68.2,
+     "end": 68.5,
+     "p": 1.0
+    },
+    {
+     "word": "lagi.",
+     "start": 68.5,
+     "end": 68.74,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "bab": "Narasi",
+   "start": 69.38,
+   "end": 72.28,
+   "text": "Yang nggak pernah kelihatan cuma usahanya.",
+   "words": [
+    {
+     "word": "Yang",
+     "start": 69.38,
+     "end": 69.84,
+     "p": 0.999
+    },
+    {
+     "word": "nggak",
+     "start": 69.84,
+     "end": 69.96,
+     "p": 0.993
+    },
+    {
+     "word": "pernah",
+     "start": 69.96,
+     "end": 70.24,
+     "p": 1.0
+    },
+    {
+     "word": "kelihatan",
+     "start": 70.24,
+     "end": 70.88,
+     "p": 0.993
+    },
+    {
+     "word": "cuma",
+     "start": 70.88,
+     "end": 71.72,
+     "p": 0.717
+    },
+    {
+     "word": "usahanya.",
+     "start": 71.72,
+     "end": 72.28,
+     "p": 0.999
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "bab": "Narasi",
+   "start": 73.84,
+   "end": 76.88,
+   "text": "Sampai suatu malam, kamu capek banget.",
+   "words": [
+    {
+     "word": "Sampai",
+     "start": 73.84,
+     "end": 74.48,
+     "p": 0.992
+    },
+    {
+     "word": "suatu",
+     "start": 74.48,
+     "end": 74.76,
+     "p": 1.0
+    },
+    {
+     "word": "malam,",
+     "start": 74.76,
+     "end": 75.26,
+     "p": 1.0
+    },
+    {
+     "word": "kamu",
+     "start": 75.54,
+     "end": 76.24,
+     "p": 0.973
+    },
+    {
+     "word": "capek",
+     "start": 76.24,
+     "end": 76.62,
+     "p": 0.985
+    },
+    {
+     "word": "banget.",
+     "start": 76.62,
+     "end": 76.88,
+     "p": 0.999
+    }
+   ]
+  },
+  {
+   "id": 24,
+   "bab": "Narasi",
+   "start": 77.08,
+   "end": 78.7,
+   "text": "Dan kamu berhenti sebentar.",
+   "words": [
+    {
+     "word": "Dan",
+     "start": 77.08,
+     "end": 77.72,
+     "p": 0.999
+    },
+    {
+     "word": "kamu",
+     "start": 77.72,
+     "end": 77.94,
+     "p": 0.999
+    },
+    {
+     "word": "berhenti",
+     "start": 77.94,
+     "end": 78.26,
+     "p": 1.0
+    },
+    {
+     "word": "sebentar.",
+     "start": 78.26,
+     "end": 78.7,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "id": 25,
+   "bab": "Narasi",
+   "start": 79.18,
+   "end": 80.42,
+   "text": "Kamu nengok ke depan.",
+   "words": [
+    {
+     "word": "Kamu",
+     "start": 79.18,
+     "end": 79.78,
+     "p": 1.0
+    },
+    {
+     "word": "nengok",
+     "start": 79.78,
+     "end": 80.04,
+     "p": 0.996
+    },
+    {
+     "word": "ke",
+     "start": 80.04,
+     "end": 80.16,
+     "p": 0.989
+    },
+    {
+     "word": "depan.",
+     "start": 80.16,
+     "end": 80.42,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "id": 26,
+   "bab": "Narasi",
+   "start": 80.9,
+   "end": 82.68,
+   "text": "Nyari orang yang dari tadi kamu kejar.",
+   "words": [
+    {
+     "word": "Nyari",
+     "start": 80.9,
+     "end": 81.34,
+     "p": 0.997
+    },
+    {
+     "word": "orang",
+     "start": 81.34,
+     "end": 81.56,
+     "p": 1.0
+    },
+    {
+     "word": "yang",
+     "start": 81.56,
+     "end": 81.68,
+     "p": 1.0
+    },
+    {
+     "word": "dari",
+     "start": 81.68,
+     "end": 81.84,
+     "p": 1.0
+    },
+    {
+     "word": "tadi",
+     "start": 81.84,
+     "end": 82.1,
+     "p": 1.0
+    },
+    {
+     "word": "kamu",
+     "start": 82.1,
+     "end": 82.34,
+     "p": 1.0
+    },
+    {
+     "word": "kejar.",
+     "start": 82.34,
+     "end": 82.68,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "id": 27,
+   "bab": "Narasi",
+   "start": 83.94,
+   "end": 85.38,
+   "text": "Nggak ada siapa -siapa.",
+   "words": [
+    {
+     "word": "Nggak",
+     "start": 83.94,
+     "end": 84.58,
+     "p": 0.68
+    },
+    {
+     "word": "ada",
+     "start": 84.58,
+     "end": 84.74,
+     "p": 1.0
+    },
+    {
+     "word": "siapa",
+     "start": 84.74,
+     "end": 85.0,
+     "p": 1.0
+    },
+    {
+     "word": "-siapa.",
+     "start": 85.0,
+     "end": 85.38,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "id": 28,
+   "bab": "Narasi",
+   "start": 86.1,
+   "end": 86.98,
+   "text": "Nggak pernah ada.",
+   "words": [
+    {
+     "word": "Nggak",
+     "start": 86.1,
+     "end": 86.4,
+     "p": 0.994
+    },
+    {
+     "word": "pernah",
+     "start": 86.4,
+     "end": 86.64,
+     "p": 1.0
+    },
+    {
+     "word": "ada.",
+     "start": 86.64,
+     "end": 86.98,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "id": 29,
+   "bab": "Narasi",
+   "start": 86.98,
+   "end": 89.52,
+   "text": "Yang dari tadi lari cuma kamu sendiri.",
+   "words": [
+    {
+     "word": "Yang",
+     "start": 86.98,
+     "end": 88.08,
+     "p": 0.529
+    },
+    {
+     "word": "dari",
+     "start": 88.08,
+     "end": 88.26,
+     "p": 0.998
+    },
+    {
+     "word": "tadi",
+     "start": 88.26,
+     "end": 88.44,
+     "p": 1.0
+    },
+    {
+     "word": "lari",
+     "start": 88.44,
+     "end": 88.72,
+     "p": 1.0
+    },
+    {
+     "word": "cuma",
+     "start": 88.72,
+     "end": 88.92,
+     "p": 0.977
+    },
+    {
+     "word": "kamu",
+     "start": 88.92,
+     "end": 89.14,
+     "p": 0.999
+    },
+    {
+     "word": "sendiri.",
+     "start": 89.14,
+     "end": 89.52,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "id": 30,
+   "bab": "Narasi",
+   "start": 90.1,
+   "end": 93.56,
+   "text": "Dalam psikologi, ada yang namanya harga diri bersyarat.",
+   "words": [
+    {
+     "word": "Dalam",
+     "start": 90.1,
+     "end": 90.7,
+     "p": 1.0
+    },
+    {
+     "word": "psikologi,",
+     "start": 90.7,
+     "end": 91.36,
+     "p": 1.0
+    },
+    {
+     "word": "ada",
+     "start": 91.56,
+     "end": 92.14,
+     "p": 0.974
+    },
+    {
+     "word": "yang",
+     "start": 92.14,
+     "end": 92.26,
+     "p": 1.0
+    },
+    {
+     "word": "namanya",
+     "start": 92.26,
+     "end": 92.58,
+     "p": 1.0
+    },
+    {
+     "word": "harga",
+     "start": 92.58,
+     "end": 92.88,
+     "p": 0.998
+    },
+    {
+     "word": "diri",
+     "start": 92.88,
+     "end": 93.14,
+     "p": 1.0
+    },
+    {
+     "word": "bersyarat.",
+     "start": 93.14,
+     "end": 93.56,
+     "p": 0.989
+    }
+   ]
+  },
+  {
+   "id": 31,
+   "bab": "Narasi",
+   "start": 94.08,
+   "end": 96.28,
+   "text": "Waktu rasa cukupmu digantung sama syarat.",
+   "words": [
+    {
+     "word": "Waktu",
+     "start": 94.08,
+     "end": 94.64,
+     "p": 1.0
+    },
+    {
+     "word": "rasa",
+     "start": 94.64,
+     "end": 94.86,
+     "p": 1.0
+    },
+    {
+     "word": "cukupmu",
+     "start": 94.86,
+     "end": 95.26,
+     "p": 0.998
+    },
+    {
+     "word": "digantung",
+     "start": 95.26,
+     "end": 95.74,
+     "p": 1.0
+    },
+    {
+     "word": "sama",
+     "start": 95.74,
+     "end": 95.92,
+     "p": 0.999
+    },
+    {
+     "word": "syarat.",
+     "start": 95.92,
+     "end": 96.28,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "id": 32,
+   "bab": "Narasi",
+   "start": 96.68,
+   "end": 99.7,
+   "text": "Harus lebih dulu, baru boleh ngerasa berharga.",
+   "words": [
+    {
+     "word": "Harus",
+     "start": 96.68,
+     "end": 97.3,
+     "p": 0.999
+    },
+    {
+     "word": "lebih",
+     "start": 97.3,
+     "end": 97.5,
+     "p": 1.0
+    },
+    {
+     "word": "dulu,",
+     "start": 97.5,
+     "end": 97.82,
+     "p": 1.0
+    },
+    {
+     "word": "baru",
+     "start": 98.1,
+     "end": 98.68,
+     "p": 0.999
+    },
+    {
+     "word": "boleh",
+     "start": 98.68,
+     "end": 98.94,
+     "p": 0.999
+    },
+    {
+     "word": "ngerasa",
+     "start": 98.94,
+     "end": 99.22,
+     "p": 0.972
+    },
+    {
+     "word": "berharga.",
+     "start": 99.22,
+     "end": 99.7,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "id": 33,
+   "bab": "Narasi",
+   "start": 100.18,
+   "end": 102.34,
+   "text": "Dan syarat -syarat itu bukan kamu yang bikin.",
+   "words": [
+    {
+     "word": "Dan",
+     "start": 100.18,
+     "end": 100.62,
+     "p": 1.0
+    },
+    {
+     "word": "syarat",
+     "start": 100.62,
+     "end": 100.86,
+     "p": 1.0
+    },
+    {
+     "word": "-syarat",
+     "start": 100.86,
+     "end": 101.08,
+     "p": 0.998
+    },
+    {
+     "word": "itu",
+     "start": 101.08,
+     "end": 101.28,
+     "p": 1.0
+    },
+    {
+     "word": "bukan",
+     "start": 101.28,
+     "end": 101.52,
+     "p": 1.0
+    },
+    {
+     "word": "kamu",
+     "start": 101.52,
+     "end": 101.82,
+     "p": 1.0
+    },
+    {
+     "word": "yang",
+     "start": 101.82,
+     "end": 101.96,
+     "p": 1.0
+    },
+    {
+     "word": "bikin.",
+     "start": 101.96,
+     "end": 102.34,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "id": 34,
+   "bab": "Narasi",
+   "start": 102.84,
+   "end": 103.84,
+   "text": "Itu titipan.",
+   "words": [
+    {
+     "word": "Itu",
+     "start": 102.84,
+     "end": 103.28,
+     "p": 0.999
+    },
+    {
+     "word": "titipan.",
+     "start": 103.28,
+     "end": 103.84,
+     "p": 0.999
+    }
+   ]
+  },
+  {
+   "id": 35,
+   "bab": "Narasi",
+   "start": 103.84,
+   "end": 106.36,
+   "text": "Dari tiap nama yang disebut di depanmu.",
+   "words": [
+    {
+     "word": "Dari",
+     "start": 103.84,
+     "end": 104.9,
+     "p": 0.84
+    },
+    {
+     "word": "tiap",
+     "start": 104.9,
+     "end": 105.12,
+     "p": 0.999
+    },
+    {
+     "word": "nama",
+     "start": 105.12,
+     "end": 105.36,
+     "p": 0.999
+    },
+    {
+     "word": "yang",
+     "start": 105.36,
+     "end": 105.48,
+     "p": 0.996
+    },
+    {
+     "word": "disebut",
+     "start": 105.48,
+     "end": 105.84,
+     "p": 0.996
+    },
+    {
+     "word": "di",
+     "start": 105.84,
+     "end": 105.92,
+     "p": 0.947
+    },
+    {
+     "word": "depanmu.",
+     "start": 105.92,
+     "end": 106.36,
+     "p": 0.998
+    }
+   ]
+  },
+  {
+   "id": 36,
+   "bab": "Narasi",
+   "start": 106.74,
+   "end": 109.54,
+   "text": "Kamu nggak pernah ngasih syarat sebanyak itu ke sahabatmu.",
+   "words": [
+    {
+     "word": "Kamu",
+     "start": 106.74,
+     "end": 107.38,
+     "p": 0.999
+    },
+    {
+     "word": "nggak",
+     "start": 107.38,
+     "end": 107.48,
+     "p": 0.411
+    },
+    {
+     "word": "pernah",
+     "start": 107.48,
+     "end": 107.72,
+     "p": 1.0
+    },
+    {
+     "word": "ngasih",
+     "start": 107.72,
+     "end": 107.96,
+     "p": 0.992
+    },
+    {
+     "word": "syarat",
+     "start": 107.96,
+     "end": 108.24,
+     "p": 0.999
+    },
+    {
+     "word": "sebanyak",
+     "start": 108.24,
+     "end": 108.62,
+     "p": 0.999
+    },
+    {
+     "word": "itu",
+     "start": 108.62,
+     "end": 108.84,
+     "p": 1.0
+    },
+    {
+     "word": "ke",
+     "start": 108.84,
+     "end": 108.96,
+     "p": 0.993
+    },
+    {
+     "word": "sahabatmu.",
+     "start": 108.96,
+     "end": 109.54,
+     "p": 0.999
+    }
+   ]
+  },
+  {
+   "id": 37,
+   "bab": "Narasi",
+   "start": 109.92,
+   "end": 111.82,
+   "text": "Jadi kenapa buat dirimu sendiri?",
+   "words": [
+    {
+     "word": "Jadi",
+     "start": 109.92,
+     "end": 110.56,
+     "p": 1.0
+    },
+    {
+     "word": "kenapa",
+     "start": 110.56,
+     "end": 110.88,
+     "p": 0.99
+    },
+    {
+     "word": "buat",
+     "start": 110.88,
+     "end": 111.1,
+     "p": 0.999
+    },
+    {
+     "word": "dirimu",
+     "start": 111.1,
+     "end": 111.44,
+     "p": 1.0
+    },
+    {
+     "word": "sendiri?",
+     "start": 111.44,
+     "end": 111.82,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "id": 38,
+   "bab": "Narasi",
+   "start": 112.3,
+   "end": 113.68,
+   "text": "Daftarnya nggak pernah habis.",
+   "words": [
+    {
+     "word": "Daftarnya",
+     "start": 112.3,
+     "end": 112.94,
+     "p": 0.998
+    },
+    {
+     "word": "nggak",
+     "start": 112.94,
+     "end": 113.08,
+     "p": 0.997
+    },
+    {
+     "word": "pernah",
+     "start": 113.08,
+     "end": 113.28,
+     "p": 1.0
+    },
+    {
+     "word": "habis.",
+     "start": 113.28,
+     "end": 113.68,
+     "p": 0.999
+    }
+   ]
+  },
+  {
+   "id": 39,
+   "bab": "Narasi",
+   "start": 114.92,
+   "end": 115.84,
+   "text": "Malam ini,",
+   "words": [
+    {
+     "word": "Malam",
+     "start": 114.92,
+     "end": 115.56,
+     "p": 0.999
+    },
+    {
+     "word": "ini,",
+     "start": 115.56,
+     "end": 115.84,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "id": 40,
+   "bab": "Narasi",
+   "start": 116.36,
+   "end": 117.46,
+   "text": "coba satu ha kecil.",
+   "words": [
+    {
+     "word": "coba",
+     "start": 116.36,
+     "end": 116.78,
+     "p": 0.995
+    },
+    {
+     "word": "satu",
+     "start": 116.78,
+     "end": 117.0,
+     "p": 0.949
+    },
+    {
+     "word": "ha",
+     "start": 117.0,
+     "end": 117.12,
+     "p": 0.56
+    },
+    {
+     "word": "kecil.",
+     "start": 117.12,
+     "end": 117.46,
+     "p": 0.958
+    }
+   ]
+  },
+  {
+   "id": 41,
+   "bab": "Narasi",
+   "start": 117.84,
+   "end": 118.96,
+   "text": "Tutup matamu.",
+   "words": [
+    {
+     "word": "Tutup",
+     "start": 117.84,
+     "end": 118.48,
+     "p": 0.998
+    },
+    {
+     "word": "matamu.",
+     "start": 118.48,
+     "end": 118.96,
+     "p": 0.999
+    }
+   ]
+  },
+  {
+   "id": 42,
+   "bab": "Narasi",
+   "start": 119.46,
+   "end": 122.22,
+   "text": "Dan bayangin anak kecil yang pulang bawa kertas nilai itu.",
+   "words": [
+    {
+     "word": "Dan",
+     "start": 119.46,
+     "end": 119.78,
+     "p": 0.999
+    },
+    {
+     "word": "bayangin",
+     "start": 119.78,
+     "end": 120.22,
+     "p": 1.0
+    },
+    {
+     "word": "anak",
+     "start": 120.22,
+     "end": 120.46,
+     "p": 0.999
+    },
+    {
+     "word": "kecil",
+     "start": 120.46,
+     "end": 120.78,
+     "p": 1.0
+    },
+    {
+     "word": "yang",
+     "start": 120.78,
+     "end": 120.92,
+     "p": 1.0
+    },
+    {
+     "word": "pulang",
+     "start": 120.92,
+     "end": 121.24,
+     "p": 0.998
+    },
+    {
+     "word": "bawa",
+     "start": 121.24,
+     "end": 121.44,
+     "p": 0.883
+    },
+    {
+     "word": "kertas",
+     "start": 121.44,
+     "end": 121.74,
+     "p": 0.999
+    },
+    {
+     "word": "nilai",
+     "start": 121.74,
+     "end": 122.0,
+     "p": 0.973
+    },
+    {
+     "word": "itu.",
+     "start": 122.0,
+     "end": 122.22,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "id": 43,
+   "bab": "Narasi",
+   "start": 122.8,
+   "end": 124.14,
+   "text": "Dia masih berdiri di situ.",
+   "words": [
+    {
+     "word": "Dia",
+     "start": 122.8,
+     "end": 123.2,
+     "p": 0.999
+    },
+    {
+     "word": "masih",
+     "start": 123.2,
+     "end": 123.42,
+     "p": 1.0
+    },
+    {
+     "word": "berdiri",
+     "start": 123.42,
+     "end": 123.78,
+     "p": 1.0
+    },
+    {
+     "word": "di",
+     "start": 123.78,
+     "end": 123.92,
+     "p": 0.989
+    },
+    {
+     "word": "situ.",
+     "start": 123.92,
+     "end": 124.14,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "id": 44,
+   "bab": "Narasi",
+   "start": 124.48,
+   "end": 126.32,
+   "text": "Nungguin ada yang bilang satu kalimat.",
+   "words": [
+    {
+     "word": "Nungguin",
+     "start": 124.48,
+     "end": 125.12,
+     "p": 0.997
+    },
+    {
+     "word": "ada",
+     "start": 125.12,
+     "end": 125.3,
+     "p": 0.998
+    },
+    {
+     "word": "yang",
+     "start": 125.3,
+     "end": 125.42,
+     "p": 1.0
+    },
+    {
+     "word": "bilang",
+     "start": 125.42,
+     "end": 125.7,
+     "p": 1.0
+    },
+    {
+     "word": "satu",
+     "start": 125.7,
+     "end": 125.94,
+     "p": 0.996
+    },
+    {
+     "word": "kalimat.",
+     "start": 125.94,
+     "end": 126.32,
+     "p": 0.995
+    }
+   ]
+  },
+  {
+   "id": 45,
+   "bab": "Narasi",
+   "start": 126.92,
+   "end": 127.62,
+   "text": "Bilang ke dia.",
+   "words": [
+    {
+     "word": "Bilang",
+     "start": 126.92,
+     "end": 127.3,
+     "p": 0.996
+    },
+    {
+     "word": "ke",
+     "start": 127.3,
+     "end": 127.42,
+     "p": 1.0
+    },
+    {
+     "word": "dia.",
+     "start": 127.42,
+     "end": 127.62,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "id": 46,
+   "bab": "Narasi",
+   "start": 128.16,
+   "end": 128.94,
+   "text": "Buat aku,",
+   "words": [
+    {
+     "word": "Buat",
+     "start": 128.16,
+     "end": 128.68,
+     "p": 0.996
+    },
+    {
+     "word": "aku,",
+     "start": 128.68,
+     "end": 128.94,
+     "p": 0.997
+    }
+   ]
+  },
+  {
+   "id": 47,
+   "bab": "Narasi",
+   "start": 129.62,
+   "end": 131.18,
+   "text": "kamu nggak perlu jadi siapa -siapa.",
+   "words": [
+    {
+     "word": "kamu",
+     "start": 129.62,
+     "end": 130.02,
+     "p": 0.985
+    },
+    {
+     "word": "nggak",
+     "start": 130.02,
+     "end": 130.16,
+     "p": 0.999
+    },
+    {
+     "word": "perlu",
+     "start": 130.16,
+     "end": 130.38,
+     "p": 1.0
+    },
+    {
+     "word": "jadi",
+     "start": 130.38,
+     "end": 130.58,
+     "p": 1.0
+    },
+    {
+     "word": "siapa",
+     "start": 130.58,
+     "end": 130.86,
+     "p": 1.0
+    },
+    {
+     "word": "-siapa.",
+     "start": 130.86,
+     "end": 131.18,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "id": 48,
+   "bab": "Narasi",
+   "start": 131.18,
+   "end": 133.88,
+   "text": "Nama -nama itu mungkin bakal terus disebut.",
+   "words": [
+    {
+     "word": "Nama",
+     "start": 131.18,
+     "end": 132.16,
+     "p": 0.941
+    },
+    {
+     "word": "-nama",
+     "start": 132.16,
+     "end": 132.42,
+     "p": 0.999
+    },
+    {
+     "word": "itu",
+     "start": 132.42,
+     "end": 132.66,
+     "p": 1.0
+    },
+    {
+     "word": "mungkin",
+     "start": 132.66,
+     "end": 132.98,
+     "p": 0.985
+    },
+    {
+     "word": "bakal",
+     "start": 132.98,
+     "end": 133.26,
+     "p": 0.999
+    },
+    {
+     "word": "terus",
+     "start": 133.26,
+     "end": 133.46,
+     "p": 0.998
+    },
+    {
+     "word": "disebut.",
+     "start": 133.46,
+     "end": 133.88,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "id": 49,
+   "bab": "Narasi",
+   "start": 134.26,
+   "end": 135.04,
+   "text": "Tapi kamu,",
+   "words": [
+    {
+     "word": "Tapi",
+     "start": 134.26,
+     "end": 134.64,
+     "p": 0.999
+    },
+    {
+     "word": "kamu,",
+     "start": 134.64,
+     "end": 135.04,
+     "p": 0.998
+    }
+   ]
+  },
+  {
+   "id": 50,
+   "bab": "Narasi",
+   "start": 136.3,
+   "end": 138.9,
+   "text": "kamu nggak lagi lari ngejar bayangan.",
+   "words": [
+    {
+     "word": "kamu",
+     "start": 136.3,
+     "end": 136.94,
+     "p": 0.975
+    },
+    {
+     "word": "nggak",
+     "start": 136.94,
+     "end": 137.1,
+     "p": 0.209
+    },
+    {
+     "word": "lagi",
+     "start": 137.1,
+     "end": 137.38,
+     "p": 1.0
+    },
+    {
+     "word": "lari",
+     "start": 137.38,
+     "end": 137.86,
+     "p": 1.0
+    },
+    {
+     "word": "ngejar",
+     "start": 137.86,
+     "end": 138.42,
+     "p": 0.984
+    },
+    {
+     "word": "bayangan.",
+     "start": 138.42,
+     "end": 138.9,
+     "p": 0.997
+    }
+   ]
+  },
+  {
+   "id": 51,
+   "bab": "Narasi",
+   "start": 140.26,
+   "end": 142.74,
+   "text": "Dan jalan di depanmu masih panjang.",
+   "words": [
+    {
+     "word": "Dan",
+     "start": 140.26,
+     "end": 140.9,
+     "p": 0.999
+    },
+    {
+     "word": "jalan",
+     "start": 140.9,
+     "end": 141.54,
+     "p": 0.976
+    },
+    {
+     "word": "di",
+     "start": 141.54,
+     "end": 141.66,
+     "p": 1.0
+    },
+    {
+     "word": "depanmu",
+     "start": 141.66,
+     "end": 141.98,
+     "p": 0.998
+    },
+    {
+     "word": "masih",
+     "start": 141.98,
+     "end": 142.2,
+     "p": 1.0
+    },
+    {
+     "word": "panjang.",
+     "start": 142.2,
+     "end": 142.74,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "id": 52,
+   "bab": "Narasi",
+   "start": 143.24,
+   "end": 144.66,
+   "text": "Cuma sekarang kosong.",
+   "words": [
+    {
+     "word": "Cuma",
+     "start": 143.24,
+     "end": 143.82,
+     "p": 0.986
+    },
+    {
+     "word": "sekarang",
+     "start": 143.82,
+     "end": 144.14,
+     "p": 1.0
+    },
+    {
+     "word": "kosong.",
+     "start": 144.14,
+     "end": 144.66,
+     "p": 0.998
+    }
+   ]
+  },
+  {
+   "id": 53,
+   "bab": "Narasi",
+   "start": 145.66,
+   "end": 146.84,
+   "text": "Nggak ada yang harus kamu susul.",
+   "words": [
+    {
+     "word": "Nggak",
+     "start": 145.66,
+     "end": 145.8,
+     "p": 0.982
+    },
+    {
+     "word": "ada",
+     "start": 145.8,
+     "end": 145.96,
+     "p": 1.0
+    },
+    {
+     "word": "yang",
+     "start": 145.96,
+     "end": 146.06,
+     "p": 1.0
+    },
+    {
+     "word": "harus",
+     "start": 146.06,
+     "end": 146.26,
+     "p": 1.0
+    },
+    {
+     "word": "kamu",
+     "start": 146.26,
+     "end": 146.46,
+     "p": 1.0
+    },
+    {
+     "word": "susul.",
+     "start": 146.46,
+     "end": 146.84,
+     "p": 0.994
+    }
+   ]
+  },
+  {
+   "id": 54,
+   "bab": "Narasi",
+   "start": 147.92,
+   "end": 151.5,
+   "text": "Versi kamu yang nggak lagi ngukur diri pakai penggaris orang lain,",
+   "words": [
+    {
+     "word": "Versi",
+     "start": 147.92,
+     "end": 148.56,
+     "p": 0.998
+    },
+    {
+     "word": "kamu",
+     "start": 148.56,
+     "end": 148.82,
+     "p": 1.0
+    },
+    {
+     "word": "yang",
+     "start": 148.82,
+     "end": 149.0,
+     "p": 1.0
+    },
+    {
+     "word": "nggak",
+     "start": 149.0,
+     "end": 149.16,
+     "p": 0.99
+    },
+    {
+     "word": "lagi",
+     "start": 149.16,
+     "end": 149.42,
+     "p": 1.0
+    },
+    {
+     "word": "ngukur",
+     "start": 149.42,
+     "end": 149.74,
+     "p": 0.971
+    },
+    {
+     "word": "diri",
+     "start": 149.74,
+     "end": 150.0,
+     "p": 1.0
+    },
+    {
+     "word": "pakai",
+     "start": 150.0,
+     "end": 150.24,
+     "p": 0.495
+    },
+    {
+     "word": "penggaris",
+     "start": 150.24,
+     "end": 150.82,
+     "p": 0.999
+    },
+    {
+     "word": "orang",
+     "start": 150.82,
+     "end": 151.06,
+     "p": 1.0
+    },
+    {
+     "word": "lain,",
+     "start": 151.06,
+     "end": 151.5,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "id": 55,
+   "bab": "Narasi",
+   "start": 151.96,
+   "end": 153.0,
+   "text": "nungguin di situ.",
+   "words": [
+    {
+     "word": "nungguin",
+     "start": 151.96,
+     "end": 152.66,
+     "p": 0.989
+    },
+    {
+     "word": "di",
+     "start": 152.66,
+     "end": 152.78,
+     "p": 0.907
+    },
+    {
+     "word": "situ.",
+     "start": 152.78,
+     "end": 153.0,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "id": 56,
+   "bab": "Narasi",
+   "start": 154.1,
+   "end": 155.88,
+   "text": "Jadi, pelan -pelan aja.",
+   "words": [
+    {
+     "word": "Jadi,",
+     "start": 154.1,
+     "end": 154.74,
+     "p": 1.0
+    },
+    {
+     "word": "pelan",
+     "start": 155.02,
+     "end": 155.36,
+     "p": 0.999
+    },
+    {
+     "word": "-pelan",
+     "start": 155.36,
+     "end": 155.6,
+     "p": 0.999
+    },
+    {
+     "word": "aja.",
+     "start": 155.6,
+     "end": 155.88,
+     "p": 0.996
+    }
+   ]
+  },
+  {
+   "id": 57,
+   "bab": "Narasi",
+   "start": 156.66,
+   "end": 158.42,
+   "text": "Nggak usah buru -buru nyusul siapa -siapa.",
+   "words": [
+    {
+     "word": "Nggak",
+     "start": 156.66,
+     "end": 157.02,
+     "p": 0.984
+    },
+    {
+     "word": "usah",
+     "start": 157.02,
+     "end": 157.22,
+     "p": 0.999
+    },
+    {
+     "word": "buru",
+     "start": 157.22,
+     "end": 157.4,
+     "p": 0.998
+    },
+    {
+     "word": "-buru",
+     "start": 157.4,
+     "end": 157.62,
+     "p": 0.987
+    },
+    {
+     "word": "nyusul",
+     "start": 157.62,
+     "end": 157.86,
+     "p": 0.985
+    },
+    {
+     "word": "siapa",
+     "start": 157.86,
+     "end": 158.1,
+     "p": 1.0
+    },
+    {
+     "word": "-siapa.",
+     "start": 158.1,
+     "end": 158.42,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "id": 58,
+   "bab": "Narasi",
+   "start": 159.38,
+   "end": 160.5,
+   "text": "Dan mulai malam ini,",
+   "words": [
+    {
+     "word": "Dan",
+     "start": 159.38,
+     "end": 159.7,
+     "p": 0.999
+    },
+    {
+     "word": "mulai",
+     "start": 159.7,
+     "end": 159.98,
+     "p": 1.0
+    },
+    {
+     "word": "malam",
+     "start": 159.98,
+     "end": 160.26,
+     "p": 1.0
+    },
+    {
+     "word": "ini,",
+     "start": 160.26,
+     "end": 160.5,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "id": 59,
+   "bab": "Narasi",
+   "start": 161.24,
+   "end": 162.52,
+   "text": "cukupin dirimu sendiri dulu.",
+   "words": [
+    {
+     "word": "cukupin",
+     "start": 161.24,
+     "end": 161.8,
+     "p": 0.671
+    },
+    {
+     "word": "dirimu",
+     "start": 161.8,
+     "end": 162.1,
+     "p": 0.998
+    },
+    {
+     "word": "sendiri",
+     "start": 162.1,
+     "end": 162.24,
+     "p": 0.988
+    },
+    {
+     "word": "dulu.",
+     "start": 162.24,
+     "end": 162.52,
+     "p": 0.959
+    }
+   ]
+  },
+  {
+   "id": 60,
+   "bab": "Narasi",
+   "start": 164.02,
+   "end": 165.4,
+   "text": "Peluk dirimu pelan -pelan ya.",
+   "words": [
+    {
+     "word": "Peluk",
+     "start": 164.02,
+     "end": 164.58,
+     "p": 0.894
+    },
+    {
+     "word": "dirimu",
+     "start": 164.58,
+     "end": 164.94,
+     "p": 0.998
+    },
+    {
+     "word": "pelan",
+     "start": 164.94,
+     "end": 165.12,
+     "p": 0.996
+    },
+    {
+     "word": "-pelan",
+     "start": 165.12,
+     "end": 165.32,
+     "p": 0.964
+    },
+    {
+     "word": "ya.",
+     "start": 165.32,
+     "end": 165.4,
+     "p": 0.813
+    }
+   ]
+  }
+ ]
+}

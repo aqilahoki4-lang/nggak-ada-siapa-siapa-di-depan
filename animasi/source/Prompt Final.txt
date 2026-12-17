@@ -1,0 +1,76 @@
+01. 0.00-1.36 | Pernah ngerasa nggak…
+02. 1.36-3.87 | kamu udah lari sekencang itu, | highlight: sekencang
+03. 3.87-5.95 | tapi nggak pernah sampai? | highlight: sampai
+04. 6.34-9.68 | Dari kecil, kamu dikasih lawan lari | highlight: lawan lari
+05. 9.68-12.00 | yang nggak pernah kamu lihat wajahnya. | highlight: wajahnya
+06. 12.00-14.58 | Umur sembilan, kamu bawa pulang nilai
+07. 14.58-16.21 | yang kamu kira bagus, | highlight: bagus
+08. 16.21-17.56 | tapi yang kedengeran malah
+09. 17.56-19.40 | nama anak tetangga. | highlight: anak tetangga
+10. 19.40-21.05 | Umur tiga belas,
+11. 21.35-23.70 | kamu berhenti cerita di meja makan, | highlight: berhenti cerita
+12. 23.70-24.86 | karena yang ditanya duluan
+13. 24.86-26.62 | selalu kabar sepupumu. | highlight: sepupumu
+14. 26.62-30.00 | Umur tujuh belas, kamu daftar tiga kali, | highlight: tiga kali
+15. 30.00-31.70 | tapi yang diceritain ke tamu
+16. 31.70-33.62 | tetap anaknya teman ayahmu. | highlight: anaknya teman ayahmu
+17. 33.62-36.28 | Dan sekarang, waktu kamu lagi
+18. 36.28-38.40 | ngebangun sesuatu pelan-pelan, | highlight: pelan-pelan
+19. 38.40-40.72 | yang disebut tetap teman seangkatanmu
+20. 40.72-42.15 | yang udah "jadi". | highlight: "jadi"
+21. 42.52-44.40 | Namanya ganti-ganti terus. | highlight: ganti-ganti
+22. 44.40-47.88 | Tapi orangnya sama: selalu yang lebih. | highlight: selalu yang lebih
+23. 47.88-49.91 | Dan selalu di depan kamu. | highlight: di depan kamu
+24. 50.30-51.94 | Nggak ada yang lihat kamu baca nilaimu
+25. 51.94-53.90 | sendiri dulu di jalan pulang, | highlight: jalan pulang
+26. 53.90-56.20 | nebak-nebak itu udah cukup apa belum. | highlight: cukup
+27. 56.20-57.24 | Nggak ada yang lihat kamu
+28. 57.24-58.46 | nyusun kalimat di kepala, | highlight: kalimat
+29. 58.46-60.20 | biar kabarmu kedengeran
+30. 60.20-61.85 | lebih bagus dari aslinya. | highlight: aslinya
+31. 62.18-62.84 | Nggak ada yang tahu,
+32. 62.84-64.84 | waktu akhirnya kamu berhasil, | highlight: berhasil
+33. 64.84-67.00 | yang kamu rasain bukan seneng —
+34. 67.00-69.38 | cuma lega karena nggak kalah lagi. | highlight: lega
+35. 69.38-70.88 | Yang nggak pernah kelihatan,
+36. 70.88-72.73 | cuma usahanya. | highlight: usahanya
+37. 73.84-77.08 | Sampai suatu malam, kamu capek banget, | highlight: capek banget
+38. 77.08-79.18 | dan kamu berhenti sebentar. | highlight: berhenti
+39. 79.18-80.90 | Kamu nengok ke depan,
+40. 80.90-83.13 | nyari orang yang dari tadi kamu kejar. | highlight: kejar
+41. 83.94-86.10 | Nggak ada siapa-siapa. | highlight: Nggak ada siapa-siapa
+42. 86.10-86.98 | Nggak pernah ada. | highlight: Nggak pernah ada
+43. 86.98-90.10 | Yang dari tadi lari, cuma kamu sendiri. | highlight: kamu sendiri
+44. 90.10-92.58 | Dalam psikologi, ada yang namanya
+45. 92.58-94.02 | harga diri bersyarat: | highlight: harga diri bersyarat
+46. 94.02-96.68 | waktu rasa cukupmu digantung sama syarat — | highlight: syarat
+47. 96.68-98.10 | harus lebih dulu,
+48. 98.10-100.19 | baru boleh ngerasa berharga. | highlight: berharga
+49. 100.19-102.83 | Dan syarat-syarat itu bukan kamu yang bikin. | highlight: bukan kamu yang bikin
+50. 102.83-103.84 | Itu titipan. | highlight: titipan
+51. 103.84-106.74 | Dari tiap nama yang disebut di depanmu.
+52. 106.74-108.84 | Kamu nggak pernah ngasih syarat sebanyak itu
+53. 108.84-109.92 | ke sahabatmu. | highlight: sahabatmu
+54. 109.92-112.30 | Jadi kenapa buat dirimu sendiri, | highlight: dirimu sendiri
+55. 112.30-114.13 | daftarnya nggak pernah habis? | highlight: nggak pernah habis
+56. 114.92-117.84 | Malam ini, coba satu hal kecil. | highlight: satu hal kecil
+57. 117.84-120.78 | Tutup matamu, dan bayangin anak kecil
+58. 120.78-122.80 | yang pulang bawa kertas nilai itu. | highlight: kertas nilai
+59. 122.80-124.48 | Dia masih berdiri di situ, | highlight: berdiri di situ
+60. 124.48-126.92 | nungguin ada yang bilang satu kalimat. | highlight: satu kalimat
+61. 126.92-129.62 | Bilang ke dia: "Buat aku,
+62. 129.62-131.18 | kamu nggak perlu jadi siapa-siapa." | highlight: nggak perlu jadi siapa-siapa
+63. 131.18-134.26 | Nama-nama itu mungkin bakal terus disebut. | highlight: terus disebut
+64. 134.26-137.38 | Tapi kamu… kamu nggak lagi
+65. 137.38-139.35 | lari ngejar bayangan. | highlight: ngejar bayangan
+66. 140.26-143.24 | Dan jalan di depanmu masih panjang — | highlight: masih panjang
+67. 143.24-145.11 | cuma sekarang kosong. | highlight: kosong
+68. 145.66-147.29 | Nggak ada yang harus kamu susul. | highlight: susul
+69. 147.92-150.00 | Versi kamu yang nggak lagi ngukur diri
+70. 150.00-151.96 | pakai penggaris orang lain | highlight: penggaris orang lain
+71. 151.96-153.45 | nungguin di situ.
+72. 154.10-156.33 | Jadi pelan-pelan aja. | highlight: pelan-pelan
+73. 156.69-158.87 | Nggak usah buru-buru nyusul siapa-siapa.
+74. 159.38-161.24 | Dan mulai malam ini,
+75. 161.24-162.97 | cukupin dirimu sendiri dulu. | highlight: cukupin dirimu sendiri
+76. 164.02-165.85 | Peluk dirimu pelan-pelan, ya. | highlight: Peluk dirimu pelan-pelan, ya.

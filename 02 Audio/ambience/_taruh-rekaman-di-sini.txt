@@ -1,0 +1,25 @@
+BUNYI RUANGAN
+
+Rekam sendiri pakai HP. Masing-masing 1-2 menit, dalam keadaan hening,
+jangan bicara, jangan bergerak:
+
+1. ruang-tamu-malam.wav     - ruang tamu atau kamar pada malam hari
+2. dapur-samar.wav          - dapur sekitar jam makan, dari jarak jauh
+3. jalanan-subuh.wav        - jalanan depan rumah sebelum subuh
+4. kipas-angin.wav          - kipas menyala di kamar kosong
+
+Kalau mau unduh: pixabay.com/sound-effects
+Kata kunci: room tone night / quiet room ambience /
+            distant kitchen ambience / wind outdoor night /
+            footsteps concrete slow
+
+CARA MENEMPELKAN
+- Satu lapis bunyi ruangan jalan terus dari detik 0 sampai akhir.
+  Jangan pernah benar-benar kosong; rekaman sungguhan selalu ada udara.
+  Level sekitar sepersepuluh volume musik.
+- Ganti bunyi ruangan tiap pindah adegan, tumpuk 2 detik supaya menyatu.
+- Di sunyi 1:38-1:41: matikan musik dan semua efek, SISAKAN bunyi
+  ruangan, bahkan turunkan sedikit. Sunyi digital total terdengar
+  seperti file rusak.
+- Jangan dirapikan terlalu bersih. Motor lewat jauh atau ayam berkokok
+  justru bikin orang percaya ada tempat sungguhan di balik gambarnya.
